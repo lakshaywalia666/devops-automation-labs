@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ DevOps Linux Toolbox
+# ⚡ DevOps Automation Toolkit
 
 ### 🚀 Learning scripts, templates, and automation labs for Linux, Docker, Kubernetes, CI/CD, GitOps, Monitoring, Security, Backup, Cloud, and Homelab Engineering.
 
@@ -49,7 +49,7 @@ It is designed for:
 
 ```mermaid
 flowchart TD
-    A["⚡ DevOps Linux Toolbox"] --> B["🐧 Linux Scripts"]
+    A["⚡ DevOps Automation Toolkit"] --> B["🐧 Linux Scripts"]
     A --> C["🐳 Docker Automation"]
     A --> D["☸️ Kubernetes Ops"]
     A --> E["🚀 CI/CD Workflows"]
